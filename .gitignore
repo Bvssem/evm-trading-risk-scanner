@@ -1,0 +1,17 @@
+out/
+cache/
+lib/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+reports/*.md
+!reports/.gitkeep
+.env
+.venv/
+venv/
+out/
+cache/
+broadcast/
+__pycache__/
+*.pyc

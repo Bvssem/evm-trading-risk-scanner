@@ -1,0 +1,17 @@
+name: Security CI
+on:
+  push:
+  pull_request:
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: stable
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: forge build
+      - run: python3 scripts/scan.py contracts/HoneypotToken.sol --no-ai

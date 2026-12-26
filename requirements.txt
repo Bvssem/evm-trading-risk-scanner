@@ -1,0 +1,4 @@
+# Core scanner uses only Python standard library.
+# Optional static analysis: install Slither separately (pipx install slither-analyzer)
+slither-analyzer>=0.10
+solc-select>=1.0
